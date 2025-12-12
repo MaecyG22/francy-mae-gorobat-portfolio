@@ -559,3 +559,15 @@ body::before, body::after{
   filter: brightness(0.85);
 }
 
+/* MOBILE HERO IMAGE ABOVE NAME */
+@media (max-width: 768px) {
+    .hero-left {
+        display: flex;
+        flex-direction: column;
+        align-items: center; /* centers content horizontally */
+    }
+    .profile-wrap {
+        order: -1; /* moves the profile image above name and description */
+        margin-bottom: 12px; /* space below image */
+    }
+}
